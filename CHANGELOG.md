@@ -1,3 +1,6 @@
+# v2.2.1
+- Update smd-reports to 0.8.0 and the report container to smd-reports_0.8.0.sif.
+
 # v2.2.0
 - Replace local report templates with pip-installed smd-reports 0.7.0 and the PGx preset.
 - Publish report JSON and target-depth TSV alongside HTML; expose the JSON workflow output.
